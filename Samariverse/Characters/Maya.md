@@ -1,0 +1,1 @@
+Sarria's sickly teenaged daughter. She spends her time helping the foragers of Wyvern's Rest and looking after the younger children. 
