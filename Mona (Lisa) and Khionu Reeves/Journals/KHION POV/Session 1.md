@@ -26,4 +26,20 @@ They pick up their pack and take their leave.
 `iv-oracle:Waypoint|34|A constructed bridge spans a river or gap|oracle_rollable:lodestar/location/overland/waypoint` 
 `iv-oracle:Landmark|36|Settlement|oracle_rollable:lodestar/location/overland/landmark` 
 
+Khion comes to the settlement of Whitebrook, an outpost. They learn that Whitebrook was recently attacked by Sendra and her forces, and have been left with casualties. 
 
+`iv-move:Gather Information|Wits|6|2|0|8|7|move:classic/adventure/gather_information` `weak hit`
+```iron-vault-mechanics
+oracle-group name="Action and Theme Oracles: New Action and Theme Oracles" {
+    oracle name="[Action and Theme Oracles \/ Action](datasworn:oracle_rollable:classic\/action_and_theme\/action)" result="Capture" roll=61
+    oracle name="[Action and Theme Oracles \/ Theme](datasworn:oracle_rollable:classic\/action_and_theme\/theme)" result="Weakness" roll=60
+}
+```
+
+Sendra had targeted the settlement's provisions on purpose, to break the spirit of the people of Whitebrook before she comes to claim their settlement. Khion is informed that Sendra had headed westward to gather more forces and come back to capture Whitebrook for good. 
+
+In how many days will Sendra be likely to arrive back?  `iv-dice:1d10|2` `Two days`
+
+Khion seeks and consults the overseer of Whitebrook,  `iv-oracle:Ironlander Names|82|Quinn|oracle_rollable:classic/name/ironlander`. 
+They offer to stay and help the villagers prepare a defence against Sendra. 
+Quinn gratefully welcomes them. 
