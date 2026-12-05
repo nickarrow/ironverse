@@ -19,9 +19,11 @@ Khion looks at the bracelet, and then at Maya. "What is this?"
 "A talisman. To protect you, cousin," she smiles. "Be safe out there, and come back whole,"
 Khion looks at their bracelet again. They nod and give Maya a small smile. "I will, Maya, thank you."
 
-
-They pay their respects to the village overseer, Lago, before they take their leave. 
+Lago, the village overseer, walks over. He raises his staff and taps the end on Khion's shoulder to bless them. Khion bows and pays their respects to Lago. 
+They pick up their pack and take their leave.
 
 `iv-move:Undertake a Journey|Wits|5|2|1|6|5|move:classic/adventure/undertake_a_journey|adds=1(Setting off from Frosthill)` 
+`iv-oracle:Waypoint|34|A constructed bridge spans a river or gap|oracle_rollable:lodestar/location/overland/waypoint` 
+`iv-oracle:Landmark|36|Settlement|oracle_rollable:lodestar/location/overland/landmark` 
 
 
