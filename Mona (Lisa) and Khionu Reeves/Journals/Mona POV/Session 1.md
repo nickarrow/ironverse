@@ -83,7 +83,7 @@ Mona's eyebrows shot up. It seemed she wasn't the only one playing for the same 
 "You're into guys?"
 Bastien tilted his head. "More or less,"
 "Then why ask me on a date?"
-"I've had my fair share of ladies and lads," he leaned back. "Not that that asshole would get it." He crossed his arms. Oh. Mona's started to understand what was happening here.
+"I've had my fair share of ladies and lads," he leaned back. "Not that *that asshole* would get it." He crossed his arms. Oh. Mona's started to understand what was happening here.
 Mona blinked, trying her hardest to look as innocent as possible. There was tea brewing here and she needed to know every detail. 
 "How'd you two break up?" 
 
