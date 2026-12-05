@@ -5,9 +5,8 @@ progress: 0
 tags:
   - incomplete
 track-type: Vow
-character: "[[Samariverse/Characters/Khion.md]]"
+character: "[[Khion]]"
 iron-vault-kind: progress
-
 ---
 
 
