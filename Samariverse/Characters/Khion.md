@@ -60,20 +60,23 @@ assets:
 
 ```iron-vault-character-assets
 ```
+
+
+
 # Equipment
-- Talisman (given by Maya)
+- Talisman (given by [[Maya]])
 # Background
 >How old is Khion?   `iv-dice:1d100|22` 
 
 # Bonds
 
-## Khinara 
+## [[Khinara]] 
 Khion's younger sister. She was tragically killed by a Chimera. 
 
-## Sarria
+## [[Sarria]]
 Khion's maternal aunt. Upon the request of her sister, she took Khion and Khinara in to raise them safely in Wyvern's Rest. 
 
-## Maya 
+## [[Maya]] 
 Sarria's teenaged daughter and cousin to Khion and Khinara. She's of sickly constitution. 
 
 ## Tiri 

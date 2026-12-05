@@ -1,5 +1,4 @@
 Khion's younger sister.
-
 Her spirit haunts Khion. Khion blames theirself for her death.
 
 ```iron-vault-mechanics
