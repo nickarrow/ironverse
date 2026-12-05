@@ -80,12 +80,6 @@ oracle-group name="Action and Theme Oracles: New Action and Theme Oracles" {
 Leader of a band of thieves. Comes from Greycliff. Befriended Mona after the latter got played in her face by her town. 
 
 
-
-
-### no
-## bond 2
-### desc 2
-
 ---
 
 
