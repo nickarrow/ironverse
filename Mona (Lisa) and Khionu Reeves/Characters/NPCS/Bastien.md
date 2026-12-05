@@ -5,3 +5,5 @@
 Has an ex that he wants to make jealous.
 `iv-oracle:Character Descriptor|100|Ironsworn|oracle_rollable:classic/character/descriptor` 
 `iv-oracle:Character Descriptor|64|Dying|oracle_rollable:classic/character/descriptor` 
+
+Met Mila while she was trying to rob his caravan. Made her go on a date with him to compensate, but only wanted the date solely to spite an ex of his. 
