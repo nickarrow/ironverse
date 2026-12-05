@@ -59,7 +59,7 @@ One of them agreed to spare the pair, but only if Mona went on a date with him.
 "What? Are you serious?" 
 The man nodded.
 Mona looked at her leader, bloody and bruised, with a limb twisted in an unnatural manner. If she didn't get back to camp then she would likely die. Mona kept getting played in her face. She wasn't even into men, but she couldn't take another risk.
-"Fine," she rolled her eyes. The man grinned. "But only one date."
+"Fine," she rolled her eyes. The man grinned. "But only one date," she added.
 "Fine by me."
 
 And so began Mona's lovely misadventure. 
