@@ -16,8 +16,29 @@ Bonds_XPEarned: 0
 FailureTrack_Progress: 0
 FailureTrack_XPEarned: 0
 iron-vault-kind: character
-pronouns: she/her
-assets: []
+pronouns: mona/lisa
+assets:
+  - id: asset:classic/path/trickster
+    abilities:
+      - true
+      - false
+      - false
+    controls: {}
+    options: {}
+  - id: asset:classic/ritual/shadow_walk
+    abilities:
+      - true
+      - false
+      - false
+    controls: {}
+    options: {}
+  - id: asset:classic/combat_talent/shield_bearer
+    abilities:
+      - true
+      - false
+      - false
+    controls: {}
+    options: {}
 ---
 
 
@@ -43,10 +64,7 @@ assets: []
 
 # Backstory
  Former warden. Got played in her face by her settlement. The injuries she sustained made her swear to never let her guard down again.
-# Childhood
-## xxxx
-# Teenage Years
-## yyy
+
 # Vows
 Learn more about mysticism and become invulnerable. `iv-track-create:Become Invulnerable|test/Progress/Become Invulnerable.md` 
 ```iron-vault-mechanics
