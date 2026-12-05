@@ -108,8 +108,11 @@ Mona rolled her eyes. "Stop with the bullshit and go talk to your ex. You've bot
 
 Bastien clenches his jaw. She clocked his tea.
 
+"He needs to know what he's missing out on."
 
+Mona scoffed. She was once again getting played in her face. "Seriously? You asked me out to get back on your ex?"
+### S3 *Bastien's House, Next Day*
 
+Unsurprisingly, it turned out that Bastien was, indeed, using Mona to get his ex's attention. 
 
-Do Mona and Khion meet in this village?
 
