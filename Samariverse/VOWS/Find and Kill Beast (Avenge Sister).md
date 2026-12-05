@@ -1,12 +1,13 @@
 ---
-name: Kill beast and avenge sister's death
+name: Find and Kill Beast (Avenge Sister)
 rank: epic
 progress: 0
 tags:
   - incomplete
 track-type: Vow
-character: "[[Khion]]"
+character: "[[Samariverse/Characters/Khion.md]]"
 iron-vault-kind: progress
+
 ---
 
 

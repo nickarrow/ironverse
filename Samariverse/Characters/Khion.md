@@ -3,9 +3,9 @@ name: Khion
 xp_spent: 0
 xp_added: 0
 momentum: 5
-edge: 2
+edge: 3
 heart: 1
-iron: 3
+iron: 2
 shadow: 1
 wits: 2
 health: 5
@@ -61,12 +61,15 @@ assets:
 ```iron-vault-character-assets
 ```
 
-
+![[Khion concept.png|700]]
 
 # Equipment
 - Talisman (given by [[Maya]])
 # Background
 >How old is Khion?   `iv-dice:1d100|22` 
+>
+## Background Vow
+`iv-track-create:Find and Kill Beast (Avenge Sister)|Samariverse/Progress/Find and Kill Beast (Avenge Sister).md` 
 
 # Bonds
 
