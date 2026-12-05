@@ -108,3 +108,8 @@ Mona rolled her eyes. "Stop with the bullshit and go talk to your ex. You've bot
 
 Bastien clenches his jaw. She clocked his tea.
 
+
+
+
+Do Mona and Khion meet in this village?
+
