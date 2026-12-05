@@ -16,30 +16,11 @@ Bonds_XPEarned: 0
 FailureTrack_Progress: 0
 FailureTrack_XPEarned: 0
 iron-vault-kind: character
-pronouns: mona/lisa
-assets:
-  - id: asset:classic/combat_talent/shield_bearer
-    abilities:
-      - true
-      - false
-      - false
-    controls: {}
-    options: {}
-  - id: asset:classic/path/trickster
-    abilities:
-      - true
-      - false
-      - false
-    controls: {}
-    options: {}
-  - id: asset:classic/ritual/shadow_walk
-    abilities:
-      - true
-      - false
-      - false
-    controls: {}
-    options: {}
+pronouns: she/her
+assets: []
 ---
+
+
 
 
 ```iron-vault-character-info
