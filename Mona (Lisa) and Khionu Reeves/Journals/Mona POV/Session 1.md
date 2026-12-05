@@ -85,5 +85,25 @@ Bastien tilted his head. "More or less,"
 "Then why ask me on a date?"
 "I've had my fair share of ladies and lads," he leaned back. "Not that *that asshole* would get it." He crossed his arms. Oh. Mona's started to understand what was happening here.
 Mona blinked, trying her hardest to look as innocent as possible. There was tea brewing here and she needed to know every detail. 
-"How'd you two break up?" 
 
+"How'd you two break up?" 
+`iv-oracle:Action 1|67|Overthrow|oracle_rollable:campaign/mythic/action_one_md` 
+`iv-oracle:Action 2|49|Interior|oracle_rollable:campaign/mythic/action_two_md` 
+
+"His taste in decorations is absolute TRASH!" He emphasised the last word with a harsh tone, "All I did was get rid of his dogshit decor and replaced it with something classier, but then he went and lost his shit on me," he huffed, "'Bastien you never take other people's opinions you always have to be right! You never listen!' blah, blah, blah," he rolls his eyes. "As if I wasn't the one fighting for our relationship. As if I didn't have to cut so many people out of my life just for him," he sighs. "I just wanted our house to look nice. And instead of a 'thank you', I get the door slammed in my face."
+
+Mona nodded. Wow, this guy was kind of an asshole. "Maybe you should've asked for his opinion before redecorating?"
+"You didn't see the shit he brought, girl, it was a capital 'E' Eyesore!" The fabled ex was taking a few peeks from behind their table. He rolled his eyes and took another swig of his drink. 
+"Still, it must suck seeing your hard work get thrown away. You know, like..." She motioned with her hands. "Imagine you were cooking a good meal for yourself, but then found out someone ate the entire thing while you were out."
+"But it's not just for myself! It's for both of us!"
+"Yeah, both of you! You just said it; it was supposed to be for both of you, but you only made it about yourself. You never even gave him a chance to redecorate with you."
+Bastien didn't respond. His eyebrows furrowed, then he sighed.
+"Okay, you have a point. But it's too late now."
+"Is it, though?" Mona took a few glances at the man sitting far away behind them. "Like," she gestured to the bar table that Bastien's ex was sitting at. "He's right there. You could say sorry."
+Bastien scoffed, then smirked. "The only person I want to focus on right is you, baby girl."
+Mona rolled her eyes "Stop with the bullshit and go talk to your ex. You've both been eyeing each other since he got here."
+
+"In fact, something tells me you only brought me here because your ex is a regular."
+`iv-oracle:50/50|82|Yes|move.oracle_rollable:classic/fate/ask_the_oracle.fifty_fifty` 
+
+Bastien clenches his jaw. She clocked his tea.
