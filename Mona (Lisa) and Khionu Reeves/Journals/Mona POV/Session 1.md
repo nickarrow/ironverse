@@ -62,4 +62,28 @@ Mona looked at her leader, bloody and bruised, with a limb twisted in an unnatur
 "Fine," she rolled her eyes. The man grinned. "But only one date," she added.
 "Fine by me."
 
-And so began Mona's lovely misadventure. 
+And so began Mona's lovely misadventure.
+
+### S2 *Village Square, Evening*
+
+Mona tried her best to seem as neutral as possible. Unfortunately, her date, who introduced himself as Bastien, was making it incredibly hard not to punch his face in. So far she's learned that he was recently single, enjoys betting on animals, and has the lovely habit of loudly chewing anything that enters his mouth. She watched patiently as he downed a piece of roast beef that would've let her crew survive for another week. 
+"Enjoying yourself?" Her tone was dripped with sarcasm that Bastien wilfully ignored. He hummed and and nodded.
+"Can I have some?" She asked.
+"Maybe if you didn't try to rob me, then I would've yes. But..."
+"You can't be serious,"
+"Bottoms up, babe," and with that he downed a large cup of beer. Fat asshole.
+
+The sound of the bar's doorbell ringing distracted the man, and his face switched from satisfaction to outright terror. Mona raised a brow.
+"My ex is here," he whispered, "play cool."
+Like she gave a shit about his ex. Out of curiosity (and spite to her lovely date), she turned around to take a look.
+"What are you doing?" Bastien asked, his tone giving away his anxiety.
+"You never mentioned you had an ex," Mona's eyes surveyed the room, until they found the new customer that walked in. They were...
+`iv-oracle:50/50|69|Yes|move.oracle_rollable:classic/fate/ask_the_oracle.fifty_fifty` 
+Mona's eyebrows shot up. It seemed she wasn't the only one playing for the same team.
+"You're into guys?"
+Bastien tilted his head. "More or less,"
+"Then why ask me on a date?"
+"I've had my fair share of ladies and lads," he leaned back. "Not that that asshole would get it." He crossed his arms. Oh. Mona's started to understand what was happening here.
+Mona blinked, trying her hardest to look as innocent as possible. There was tea brewing here and she needed to know every detail. 
+"How'd you two break up?" 
+
