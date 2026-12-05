@@ -27,6 +27,7 @@ oracle-group name="Settlement Oracles > Quick Settlement Name Generator: New Set
     oracle name="[Settlement Oracles \/ Quick Settlement Name Generator \/ Suffix A](datasworn:oracle_rollable:lodestar\/settlement\/quick_name\/suffix_a)" result="-bridge" roll=14
 }
 ```
+
 `iv-oracle:Settlement Trouble|9|Old wounds reopened|oracle_rollable:classic/settlement/trouble`  `iv-oracle:Building a Prompt|36|Descriptor + Focus|oracle_rollable:lodestar/core/building_prompt` 
 
 ```iron-vault-mechanics

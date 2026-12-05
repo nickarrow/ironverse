@@ -64,7 +64,7 @@ Mona looked at her leader, bloody and bruised, with a limb twisted in an unnatur
 
 And so began Mona's lovely misadventure.
 
-### S2 *Village Square, Evening*
+### S2 *Longwood Village, Evening*
 
 Mona tried her best to seem as neutral as possible. Unfortunately, her date, who introduced himself as Bastien, was making it incredibly hard not to punch his face in. So far she's learned that he was recently single, enjoys betting on animals, and has the lovely habit of loudly chewing anything that enters his mouth. She watched patiently as he downed a piece of roast beef that would've let her crew survive for another week. 
 "Enjoying yourself?" Her tone was dripped with sarcasm that Bastien wilfully ignored. He hummed and and nodded.
