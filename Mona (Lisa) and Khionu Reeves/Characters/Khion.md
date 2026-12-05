@@ -2,7 +2,7 @@
 name: Khion
 xp_spent: 0
 xp_added: 0
-momentum: 5
+momentum: 6
 edge: 3
 heart: 1
 iron: 2
