@@ -65,6 +65,8 @@ assets:
 # Backstory
  Riased an orphan in Moonbridge and eventually became a warden during her late teens. Got played in her face by her settlement. The injuries she sustained made her quit and swear to never let her guard down again.
 
+`iv-dice:6d6{6+1+5+6+6+2}|26` 
+
 # Vows
 Learn more about mysticism and become invulnerable. `iv-track-create:Become Invulnerable|test/Progress/Become Invulnerable.md` 
 ```iron-vault-mechanics
