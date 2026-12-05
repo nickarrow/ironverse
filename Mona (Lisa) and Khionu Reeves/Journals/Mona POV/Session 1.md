@@ -101,7 +101,7 @@ Bastien didn't respond. His eyebrows furrowed, then he sighed.
 "Okay, you have a point. But it's too late now."
 "Is it, though?" Mona took a few glances at the man sitting far away behind them. "Like," she gestured to the bar table that Bastien's ex was sitting at. "He's right there. You could say sorry."
 Bastien scoffed, then smirked. "The only person I want to focus on right is you, baby girl."
-Mona rolled her eyes "Stop with the bullshit and go talk to your ex. You've both been eyeing each other since he got here."
+Mona rolled her eyes. "Stop with the bullshit and go talk to your ex. You've both been eyeing each other since he got here."
 
 "In fact, something tells me you only brought me here because your ex is a regular."
 `iv-oracle:50/50|82|Yes|move.oracle_rollable:classic/fate/ask_the_oracle.fifty_fifty` 
