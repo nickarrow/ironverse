@@ -5,8 +5,23 @@
 
 **Goals:** 
 
-### S1 *Outside of Frosthill, day*
+### S1 *Frosthill, day*
 
-Khion stands outside the entrance of the settlement of Frosthill. 
+Khion stands outside the entrance of the settlement of Frosthill with their hound companion, Tiri. As they double check their pack, they hear footsteps in the snow, walking towards them. Khion looks up and sees their cousin, Maya. 
+
+"Go back inside, Maya, it's cold out here." Khion orders.
+"I have something to give you before you go," she replies.
+
+From the pocket of her robe, she takes out a bracelet made of colourful glass beads, amber, and silver. She grabs Khion's wrist and pulls their hand towards herself. She gingerly slips the bracelet on Khion's wrist.
+
+Khion looks at the bracelet, and then at Maya. "What is this?"
+
+"A talisman. To protect you, cousin," she smiles. "Be safe out there, and come back whole,"
+Khion looks at their bracelet again. They nod and give Maya a small smile. "I will, Maya, thank you."
+
+
+They pay their respects to the village overseer, Lago, before they take their leave. 
 
 `iv-move:Undertake a Journey|Wits|5|2|1|6|5|move:classic/adventure/undertake_a_journey|adds=1(Setting off from Frosthill)` 
+
+
