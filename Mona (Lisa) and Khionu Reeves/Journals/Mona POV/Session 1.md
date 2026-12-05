@@ -107,3 +107,4 @@ Mona rolled her eyes "Stop with the bullshit and go talk to your ex. You've both
 `iv-oracle:50/50|82|Yes|move.oracle_rollable:classic/fate/ask_the_oracle.fifty_fifty` 
 
 Bastien clenches his jaw. She clocked his tea.
+
