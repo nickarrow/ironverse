@@ -43,3 +43,7 @@ In how many days will Sendra be likely to arrive back?  `iv-dice:1d10|2` `Two da
 Khion seeks and consults the overseer of Whitebrook,  `iv-oracle:Ironlander Names|82|Quinn|oracle_rollable:classic/name/ironlander`. 
 They offer to stay and help the villagers prepare a defence against Sendra. 
 Quinn gratefully welcomes them. 
+
+
+
+
