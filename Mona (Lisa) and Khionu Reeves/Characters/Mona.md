@@ -32,7 +32,6 @@ assets:
       - true
     controls: {}
     options: {}
-initiative: false
 callsign: Mona
 ---
 
