@@ -26,3 +26,4 @@ On a rough road leading to the settlement of Stormrest.
 `iv-progress:End the Fight|Wolfdogs|6|5|3|Mona (Lisa) and Khionu Reeves/Progress/Wolfdogs.md|move:classic/combat/end_the_fight`  `iv-track-complete:Wolfdogs|Mona (Lisa) and Khionu Reeves/Progress/Wolfdogs.md` 
 
 `iv-move:Strike|Edge|2|3|0|6|3|move:classic/combat/strike` 
+`iv-move:Clash|Iron|6|2|0|6|4|move:classic/combat/clash` 

@@ -1,7 +1,7 @@
 ---
 name: Guards
 rank: formidable
-progress: 20
+progress: 28
 tags:
   - incomplete
 track-type: Combat
