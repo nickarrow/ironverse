@@ -161,6 +161,21 @@ Wynne shows up at the fray.
 
 `iv-oracle:Action|68|Restore|oracle_rollable:classic/action_and_theme/action`  `iv-oracle:Theme|54|Creature|oracle_rollable:classic/action_and_theme/theme` 
 
-
 `iv-move:Clash|Iron|1|1|0|3|2|move:classic/combat/clash|burn=4:2` 
+
+`iv-noroll:Aid Your Ally|move:classic/relationship/aid_your_ally` 
+Mona gives Khion a dagger.
+
+`iv-move:Strike|Iron|2|1|0|10|7|move:classic/combat/strike` `| MISS`
+`iv-move:Clash|Iron|5|1|0|5|5|move:classic/combat/clash` 
+
+They successfully kill all the wolfdogs. Wynne and the guards back up.
+
+`iv-move:Strike|Iron|3|1|0|10|7|move:classic/combat/strike` `| MISS`
+`iv-oracle:Pay the Price|71|It is stressful.|move.oracle_rollable:classic/fate/pay_the_price.pay_the_price` 
+`iv-oracle:Endure Stress|64|You persevere.|move.oracle_rollable:classic/suffer/endure_stress.endure_stress` 
+
+`iv-move:Clash|Iron|2|1|0|8|10|move:classic/combat/clash` `| MISS`
+`iv-oracle:Pay the Price|65|It is harmful.|move.oracle_rollable:classic/fate/pay_the_price.pay_the_price` 
+`iv-oracle:Endure Harm|69|You are battered but still standing.|move.oracle_rollable:classic/suffer/endure_harm.endure_harm` 
 

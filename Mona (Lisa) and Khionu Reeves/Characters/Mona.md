@@ -8,8 +8,8 @@ heart: 2
 iron: 1
 shadow: 3
 wits: 2
-health: 5
-spirit: 5
+health: 2
+spirit: 2
 supply: 5
 Bonds_Progress: 0
 Bonds_XPEarned: 0
@@ -32,7 +32,8 @@ assets:
       - true
     controls: {}
     options: {}
-initiative: true
+initiative: false
+callsign: Mona
 ---
 
 
