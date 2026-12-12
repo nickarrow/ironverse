@@ -1,13 +1,12 @@
 ---
 name: Guards
 rank: formidable
-progress: 0
+progress: 20
 tags:
   - incomplete
 track-type: Combat
-character: "[[Mona (Lisa) and Khionu Reeves/Characters/Khion.md]]"
+character:
 iron-vault-kind: progress
-
 ---
 
 
