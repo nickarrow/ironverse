@@ -160,3 +160,7 @@ Wynne shows up at the fray.
 `iv-move:Clash|Iron|2|1|0|10|2|move:classic/combat/clash` 
 
 `iv-oracle:Action|68|Restore|oracle_rollable:classic/action_and_theme/action`  `iv-oracle:Theme|54|Creature|oracle_rollable:classic/action_and_theme/theme` 
+
+
+`iv-move:Clash|Iron|1|1|0|3|2|move:classic/combat/clash|burn=4:2` 
+

@@ -2,7 +2,7 @@
 name: Mona
 xp_spent: 0
 xp_added: 0
-momentum: 4
+momentum: 2
 edge: 1
 heart: 2
 iron: 1
@@ -32,7 +32,7 @@ assets:
       - true
     controls: {}
     options: {}
-initiative: false
+initiative: true
 ---
 
 
