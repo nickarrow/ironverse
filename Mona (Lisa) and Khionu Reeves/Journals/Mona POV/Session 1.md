@@ -179,3 +179,15 @@ They successfully kill all the wolfdogs. Wynne and the guards back up.
 `iv-oracle:Pay the Price|65|It is harmful.|move.oracle_rollable:classic/fate/pay_the_price.pay_the_price` 
 `iv-oracle:Endure Harm|69|You are battered but still standing.|move.oracle_rollable:classic/suffer/endure_harm.endure_harm` 
 
+Does Wynne stand her ground or run away?
+`iv-oracle:Likely|79|Yes|move.oracle_rollable:classic/fate/ask_the_oracle.likely` `She stands her ground.`
+
+`iv-move:Clash|Iron|2|1|0|2|10|move:classic/combat/clash` 
+`iv-oracle:Pay the Price|11|You are separated from something or someone.|move.oracle_rollable:classic/fate/pay_the_price.pay_the_price` 
+
+`iv-move:Clash|Edge|1|1|0|7|9|move:classic/combat/clash` `| MISS`
+`iv-oracle:Pay the Price|92|It forces you to act against your best intentions.|move.oracle_rollable:classic/fate/pay_the_price.pay_the_price` 
+
+`iv-move:Face Danger|Edge|2|1|0|2|10|move:classic/adventure/face_danger` 
+`iv-oracle:Endure Stress|84|You persevere.|move.oracle_rollable:classic/suffer/endure_stress.endure_stress` 
+
