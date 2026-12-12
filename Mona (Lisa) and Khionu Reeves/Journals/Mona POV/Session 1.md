@@ -115,4 +115,35 @@ Mona scoffed. She was once again getting played in her face. "Seriously? You ask
 
 Unsurprisingly, it turned out that Bastien was, indeed, using Mona to get his ex's attention. 
 
+### S4 *Somewhere In Tempest Hills*
+
+- Is Wynne in her longhouse?  `iv-oracle:Small Chance|95|Yes|move.oracle_rollable:classic/fate/ask_the_oracle.small_chance` 
+
+`iv-move:Face Danger|Shadow|2|3|0|2|5|move:classic/adventure/face_danger` 
+
+`iv-move:Face Danger|Shadow|5|3|0|1|3|move:classic/adventure/face_danger` 
+
+`iv-move:Face Danger|Shadow|5|3|0|1|5|move:classic/adventure/face_danger` 
+
+1-50: she learns the schedule 
+51-100 she tries to charm Wynne
+`iv-oracle:50/50|50|No|move.oracle_rollable:classic/fate/ask_the_oracle.fifty_fifty` 
+
+Mona uses her shadow cloak to knock out the guards.
+
+`iv-dice:1d6{3} + 3|6` 
+
+`iv-dice:2d10{9+3}|12` -> weak hit
+
+`iv-move:Enter the Fray|Shadow|3|3|3|3|8|move:classic/combat/enter_the_fray|adds=3(shadow)` 
+
+`iv-move:Enter the Fray|Shadow|4|3|1|1|5|move:classic/combat/enter_the_fray|adds=1(shadow walk)` 
+
+`iv-move:Enter the Fray|Shadow|4|3|1|2|5|move:classic/combat/enter_the_fray|adds=1(shadow walk)` 
+
+`iv-move:Strike|Edge|1|1|0|8|4|move:classic/combat/strike` `MISS`
+
+`iv-oracle:Pay the Price|12|You are separated from something or someone.|move.oracle_rollable:classic/fate/pay_the_price.pay_the_price` 
+`iv-oracle:Action|39|Destroy|oracle_rollable:classic/action_and_theme/action` 
+`iv-oracle:Theme|33|Peace|oracle_rollable:classic/action_and_theme/theme` 
 

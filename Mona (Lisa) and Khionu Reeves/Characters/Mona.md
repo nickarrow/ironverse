@@ -2,7 +2,7 @@
 name: Mona
 xp_spent: 0
 xp_added: 0
-momentum: 2
+momentum: 4
 edge: 1
 heart: 2
 iron: 1
@@ -16,29 +16,30 @@ Bonds_XPEarned: 0
 FailureTrack_Progress: 0
 FailureTrack_XPEarned: 0
 iron-vault-kind: character
-pronouns: mona/lisa
+pronouns: she/her
 assets:
   - id: asset:classic/path/trickster
     abilities:
       - true
-      - false
-      - false
+      - true
+      - true
     controls: {}
     options: {}
   - id: asset:classic/ritual/shadow_walk
     abilities:
       - true
-      - false
-      - false
+      - true
+      - true
     controls: {}
     options: {}
   - id: asset:classic/combat_talent/shield_bearer
     abilities:
       - true
-      - false
-      - false
+      - true
+      - true
     controls: {}
     options: {}
+initiative: false
 ---
 
 
