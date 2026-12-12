@@ -154,3 +154,9 @@ Mona uses her shield and it breaks. Rip.
 `iv-move:Strike|Iron|1|1|0|6|10|move:classic/combat/strike` `| MISS`
 
 `iv-oracle:Pay the Price|48|A new danger or foe is revealed.|move.oracle_rollable:classic/fate/pay_the_price.pay_the_price` 
+
+Wynne shows up at the fray.
+
+`iv-move:Clash|Iron|2|1|0|10|2|move:classic/combat/clash` 
+
+`iv-oracle:Action|68|Restore|oracle_rollable:classic/action_and_theme/action`  `iv-oracle:Theme|54|Creature|oracle_rollable:classic/action_and_theme/theme` 

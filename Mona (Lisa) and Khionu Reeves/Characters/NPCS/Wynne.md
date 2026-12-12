@@ -13,3 +13,4 @@ oracle-group name="Ironlander: New Ironlander" {
 }
 ```
 
+`iv-oracle:First Look|30|Unassuming|oracle_rollable:lodestar/character/first_look` 
