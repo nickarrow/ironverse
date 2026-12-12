@@ -147,3 +147,10 @@ Mona uses her shadow cloak to knock out the guards.
 `iv-oracle:Action|39|Destroy|oracle_rollable:classic/action_and_theme/action` 
 `iv-oracle:Theme|33|Peace|oracle_rollable:classic/action_and_theme/theme` 
 
+`iv-move:Face Danger|Edge|4|1|1|2|8|move:classic/adventure/face_danger|adds=1(shield bearer)` 
+
+Mona uses her shield and it breaks. Rip.
+
+`iv-move:Strike|Iron|1|1|0|6|10|move:classic/combat/strike` `| MISS`
+
+`iv-oracle:Pay the Price|48|A new danger or foe is revealed.|move.oracle_rollable:classic/fate/pay_the_price.pay_the_price` 

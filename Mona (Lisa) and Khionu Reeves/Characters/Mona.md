@@ -32,14 +32,7 @@ assets:
       - true
     controls: {}
     options: {}
-  - id: asset:classic/combat_talent/shield_bearer
-    abilities:
-      - true
-      - true
-      - true
-    controls: {}
-    options: {}
-initiative: false
+initiative: true
 ---
 
 
