@@ -191,3 +191,10 @@ Does Wynne stand her ground or run away?
 `iv-move:Face Danger|Edge|2|1|0|2|10|move:classic/adventure/face_danger` 
 `iv-oracle:Endure Stress|84|You persevere.|move.oracle_rollable:classic/suffer/endure_stress.endure_stress` 
 
+
+### S5 *Woods, night*
+`iv-move:Make Camp|Supply|1|5|0|7|4|move:classic/adventure/make_camp` 
+`They recuperate. +1 health to both Mona and Khion`
+
+
+
