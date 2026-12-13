@@ -2,13 +2,13 @@
 name: Khion
 xp_spent: 0
 xp_added: 0
-momentum: 5
+momentum: 4
 edge: 3
 heart: 1
 iron: 2
 shadow: 1
 wits: 2
-health: 5
+health: 2
 spirit: 5
 supply: 5
 Bonds_Progress: 4
@@ -40,7 +40,6 @@ assets:
       - false
     controls: {}
     options: {}
-initiative: true
 ---
 
 

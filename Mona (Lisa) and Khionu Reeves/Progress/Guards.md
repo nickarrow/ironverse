@@ -3,7 +3,7 @@ name: Guards
 rank: formidable
 progress: 28
 tags:
-  - incomplete
+  - complete
 track-type: Combat
 character:
 iron-vault-kind: progress
