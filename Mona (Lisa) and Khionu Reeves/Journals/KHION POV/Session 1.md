@@ -19,8 +19,3 @@ Khion steps through the bushes as quiet as he can when he steps on a twig, which
 
 `iv-move:Enter the Fray|Shadow|5|1|0|10|5|move:classic/combat/enter_the_fray` `Take initiative`
 
-`iv-oracle:Ironlander Names|116|Morgan|oracle_rollable:classic/name/ironlander` 
-`iv-oracle:Character Role|62|Artisan|oracle_rollable:classic/character/role` 
-`iv-oracle:Character Descriptor|16|Jealous|oracle_rollable:classic/character/descriptor` 
-`iv-oracle:Creature|38|Eaglespire|oracle_rollable:classic/settlement/name/creature` 
-`iv-oracle:Region|65|Hinterlands|oracle_rollable:classic/place/region` 
